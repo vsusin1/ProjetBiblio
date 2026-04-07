@@ -1,0 +1,10 @@
+@BiblioAPI_HostAddress = http://localhost:5227
+
+GET {{BiblioAPI_HostAddress}}/api/books
+Accept: application/json
+
+GET {{BiblioAPI_HostAddress}}/api/categories
+Accept: application/json
+
+
+###

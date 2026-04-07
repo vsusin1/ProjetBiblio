@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="BiblioAPI/BiblioAPI.csproj" />
+  <Project Path="ProjetBiblio/ProjetBiblio.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
